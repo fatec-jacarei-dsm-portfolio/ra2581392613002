@@ -15,6 +15,6 @@
 
 **Vídeos de Apresentação**
 
-🎤 2DSM - [Vídeo a disponibilizar](https://youtu.be/rT2xbrMs7z0)  
+🎤 2DSM - [Assista ao video](https://youtu.be/rT2xbrMs7z0)  
 🎤 4DSM - Entrega futura  
 🎤 6DSM - Entrega futura
