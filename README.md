@@ -2,7 +2,7 @@
 
 **Aluno:** Vitor Leonardo Souza Hirch  
 **Curso:** Desenvolvimento de Software Multiplataforma  
-**Turma:** 1º Semestre de 2026
+**Turma:** DSM2026-1
 **Semestre Atual** 2º Semestre
 
 ---
